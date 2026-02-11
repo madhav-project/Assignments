@@ -69,9 +69,6 @@ console.log(data);
 data = true;
 console.log(data);
 
-/****************************************************/
-/*******NON-PRIMITIVE DATA TYPES IN TYPESCRIPT*******/
-/****************************************************/
 
 //1. Object ==> The data type that we are going to use to store key-value pairs.
 interface personInfo {
