@@ -13,8 +13,8 @@ let personPhoneNumber: string = "123-456-7890";
 console.log(personPhoneNumber);
 
 // 4. Amount of money in a customer's bank account: 1000.50
-let accountBalance: number = 1000.50;
-console.log(accountBalance);
+let userAccountBalance: number = 1000.50;
+console.log(userAccountBalance);
 
 //5. Person's email address: "john.doe@example.com"
 let emailAddress: string = "john.doe@example.com";
